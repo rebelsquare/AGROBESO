@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGROBESO - Authentic Ghanaian Restaurant in Thornton Heath</title>
+    <meta name="description" content="Bringing the authentic taste of Ghana to Thornton Heath. Enjoy traditional Ghanaian cuisine at AGROBESO.">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>????</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Navigation -->
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-red-50 to-orange-50">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute inset-0" style="background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiM5OTJCMkIiPjxwYXRoIGQ9Ik0zMCAwdjYwSDBWMHoiLz48cGF0aCBkPSJNNjAgMzBIMFY2MGg2MHoiLz48L2c+PC9nPjwvc3ZnPg=='); background-size: 60px 60px;"></div>
+        </div>
+        <div class="relative container mx-auto px-4 py-12 md:py-20">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-7xl font-bold text-red-800 mb-4 tracking-tight">AGROBESO</h1>
+                <div class="w-24 h-1 bg-orange-500 mx-auto mb-6"></div>
+                <p class="text-lg md:text-xl text-gray-700 max-w-2xl mx-auto italic">"Bringing the authentic taste of Ghana to Thornton Heath"</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <div class="flex items-center text-gray-600">
+                        <i data-feather="map-pin" class="w-5 h-5 mr-2"></i>
+                        <span class="text-sm">Thornton Heath</span>
+                    </div>
+                    <div class="flex items-center text-gray-600">
+                        <i data-feather="star" class="w-5 h-5 mr-2 text-yellow-500"></i>
+                        <span class="text-sm">Food Hygiene Rated Good</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Navigation -->
+    <section class="sticky top-0 z-40 bg-white shadow-md border-b border-gray-200">
+        <div class="container mx-auto px-4">
+            <div class="flex overflow-x-auto py-3 space-x-6 text-sm font-medium">
+                <a href="#starters" class="text-red-700 hover:text-orange-500 transition-colors whitespace-nowrap">Starters</a>
+                <a href="#mains" class="text-red-700 hover:text-orange-500 transition-colors whitespace-nowrap">Main Courses</a>
+                <a href="#sides" class="text-red-700 hover:text-orange-500 transition-colors whitespace-nowrap">Sides & Complements</a>
+                <a href="#drinks" class="text-red-700 hover:text-orange-500 transition-colors whitespace-nowrap">Drinks</a>
+                <a href="#testimonials" class="text-red-700 hover:text-orange-500 transition-colors whitespace-nowrap">Reviews</a>
+                <a href="#contact" class="text-red-700 hover:text-orange-500 transition-colors whitespace-nowrap">Contact</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-red-800 mb-4">Our Menu</h2>
+                <div class="w-20 h-1 bg-orange-500 mx-auto"></div>
+            </div>
+
+            <!-- Starters -->
+            <div id="starters" class="mb-16 scroll-mt-20">
+                <div class="flex items-center mb-8">
+                    <h3 class="text-2xl font-bold text-red-700">Starters</h3>
+                    <div class="flex-1 h-px bg-gray-300 ml-4"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Kelewele</h4>
+                            <span class="text-orange-600 font-bold">£5-£8</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Spicy fried plantains seasoned with ginger, pepper, and spices</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Chichinga</h4>
+                            <span class="text-orange-600 font-bold">£7-£10</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Ghanaian-style suya-spiced kebabs (beef or chicken)</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Meat Pies</h4>
+                            <span class="text-orange-600 font-bold">£4-£6</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Savory Ghanaian-style pastries with spiced meat filling</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Courses -->
+            <div id="mains" class="mb-16 scroll-mt-20">
+                <div class="flex items-center mb-8">
+                    <h3 class="text-2xl font-bold text-red-700">Main Courses</h3>
+                    <div class="flex-1 h-px bg-gray-300 ml-4"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="menu-card bg-gradient-to-br from-red-50 to-orange-50 rounded-lg shadow-sm hover:shadow-lg transition-all p-6 border border-red-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Jollof Rice</h4>
+                            <span class="text-orange-600 font-bold">£8-£12</span>
+                        </div>
+                        <p class="text-gray-600 text-sm italic">"Perfectly steamed long-grain rice simmered in a rich, aromatic blend of tomatoes, red peppers, onions, and spices."</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Waakye</h4>
+                            <span class="text-orange-600 font-bold">£9-£13</span>
+                        </div>
+                        <p class="text-gray-600 text-sm italic">"Rice and beans infused with millet leaves, served with protein, garri, and spicy shito sauce."</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Banku with Tilapia</h4>
+                            <span class="text-orange-600 font-bold">£12-£16</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Fermented corn and cassava dough with grilled tilapia</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Fufu with Palm Nut Soup</h4>
+                            <span class="text-orange-600 font-bold">£11-£15</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Pounded yam and plantain with rich palm nut soup</p>
+                    </div>
+                    <div class="menu-card bg-gradient-to-br from-red-50 to-orange-50 rounded-lg shadow-sm hover:shadow-lg transition-all p-6 border border-red-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Kenkey with Peanut Soup</h4>
+                            <span class="text-orange-600 font-bold">£10-£14</span>
+                        </div>
+                        <p class="text-gray-600 text-sm italic">"Fermented corn dumplings with creamy peanut soup made from groundnuts and aromatic spices."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sides & Complements -->
+            <div id="sides" class="mb-16 scroll-mt-20">
+                <div class="flex items-center mb-8">
+                    <h3 class="text-2xl font-bold text-red-700">Sides & Complements</h3>
+                    <div class="flex-1 h-px bg-gray-300 ml-4"></div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Shito Sauce</h4>
+                            <span class="text-orange-600 font-bold">£3-£5</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Spicy black pepper sauce made with seafood and spices</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Fried Plantains</h4>
+                            <span class="text-orange-600 font-bold">£3-£4</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Sweet ripe plantains fried golden brown</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-lg font-semibold text-gray-800">Salads</h4>
+                            <span class="text-orange-600 font-bold">£3-£5</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Fresh mixed vegetables with a West African twist</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div id="drinks" class="mb-16 scroll-mt-20">
+                <div class="flex items-center mb-8">
+                    <h3 class="text-2xl font-bold text-red-700">Drinks</h3>
+                    <div class="flex-1 h-px bg-gray-300 ml-4"></div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Traditional Drinks</h4>
+                        <p class="text-gray-600 text-sm">Hibiscus, ginger beer, sobolo (£2-£4)</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Soft Drinks</h4>
+                        <p class="text-gray-600 text-sm">Coca-Cola, Fanta, Sprite, etc. (£1.50-£2.50)</p>
+                    </div>
+                    <div class="menu-card bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow p-6 border border-gray-100">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Water</h4>
+                        <p class="text-gray-600 text-sm">Still or sparkling (£1-£2)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 bg-gradient-to-br from-red-50 to-orange-50 scroll-mt-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-red-800 mb-4">What Our Customers Say</h2>
+                <div class="w-20 h-1 bg-orange-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white rounded-lg p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Good food and consistently flavorful."</p>
+                    <p class="text-right font-semibold text-red-700">– Dan Dan</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Great service and good food."</p>
+                    <p class="text-right font-semibold text-red-700">– Felicia</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Top-notch Kenkey and peanut soup!"</p>
+                    <p class="text-right font-semibold text-red-700">– AI summary</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="py-16 bg-white scroll-mt-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-red-800 mb-4">Visit Us</h2>
+                <div class="w-20 h-1 bg-orange-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <div>
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-semibold text-red-700 mb-4">Get in Touch</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i data-feather="map-pin" class="w-6 h-6 text-orange-500 mr-3 mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Address</p>
+                                    <p class="text-gray-600">23 Brigstock Road, Thornton Heath, CR7 7JJ</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="phone" class="w-6 h-6 text-orange-500 mr-3 mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Phone</p>
+                                    <p class="text-gray-600"><a href="tel:+442086846699" class="hover:text-orange-500 transition-colors">+44 20 8684 6699</a></p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="clock" class="w-6 h-6 text-orange-500 mr-3 mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Opening Hours</p>
+                                    <p class="text-gray-600">Sunday: 10:30AM–11:00PM</p>
+                                    <p class="text-gray-600">Monday–Saturday: 12:00PM–10:30PM</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="award" class="w-6 h-6 text-orange-500 mr-3 mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Food Hygiene Rating</p>
+                                    <p class="text-gray-600">Rated "Good" by Food Standards Agency (June 2024)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-red-50 rounded-lg p-4 border border-red-100">
+                        <p class="text-center text-red-700 font-semibold">
+                            <span class="text-2xl">#</span>AgrobesoThorntonHeath
+                        </p>
+                        <p class="text-center text-sm text-gray-600 mt-2">Share your experience on social media!</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="rounded-lg overflow-hidden shadow-lg h-full min-h-[400px]">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2486.119436574887!2d-0.10558808423354094!3d51.397265979613345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876082e4f8b9a9f%3A0x7f8b9a9f9f9f9f9f!2s23%20Brigstock%20Rd%2C%20Thornton%20Heath%2C%20Croydon%20CR7%207JJ%2C%20UK!5e0!3m2!1sen!2sus!4v1234567890"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            class="w-full h-full min-h-[400px]">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <custom-footer></custom-footer>
+
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
